@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для Леры 💜</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  font-family: Arial, sans-serif;
+  color: #59446f;
+  background: linear-gradient(135deg, #f8efff, #dfc7ff, #fcecff);
+}
+
+.card {
+    animation: cardAppear 1s ease-out;
+transform-origin: center;
+  width: min(90%, 580px);
+  padding: 35px 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.82);
+  border: 1px solid white;
+  border-radius: 28px;
+  box-shadow: 0 15px 55px #9872bd55;
+  z-index: 2;
+  animation: glow 4s infinite ease-in-out;
+}
+
+h1 {
+  color: #a174cf;
+  font-size: 34px;
+  text-shadow: 0 0 10px #d8aaff, 0 0 25px #c084fc;
+animation: glow 2s ease-in-out infinite alternate;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 25px;
+  margin: 10px;
+  background: #ad86d8;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #9369c4;
+  transform: scale(1.05);
+}
+
+#surprise {
+  display: none;
+  animation: appear 1.5s ease;
+}
+
+.heart {
+  font-size: 45px;
+  animation: pulse 1.5s infinite;
+}
+
+.stars {
+  font-size: 25px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  animation: fly 6s linear forwards;
+  z-index: 1;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fly {
+  0% {
+    transform: translateY(0) rotate(0);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+  50% {
+    box-shadow: 0 15px 65px #b58be880;
+  }
+}
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #d8aaff;
+  }
+  to {
+    text-shadow: 0 0 20px #c084fc, 0 0 35px #d8aaff;
+  }
+}
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" src="vodny.m4a" preload="auto" loop></audio>
+
+<main class="card">
+
+  <section id="intro">
+    <div class="stars">✨ 🌷 ✨</div>
+    <h1> А вот и тот самый подгон 💜</h1>
+    <p></p>
+    <button onclick="openSurprise()">Открыть сюрприз 💜</button>
+  </section>
+<div style="margin-top:25px;">
+  <button onclick="document.getElementById('letter').style.display = document.getElementById('letter').style.display === 'block' ? 'none' : 'block'">
+  💌 Открыть письмо
+</button>
+
+  <div id="letter" style="
+    display:none;
+    margin-top:20px;
+    padding:22px;
+    background:#f7edff;
+    border-radius:20px;
+    animation:appear 1s ease;
+  ">
+    <h2> Россия.Путин.Победа. 💜</h2>
+    <p>
+      Лера, пусть этот день будет наполнен улыбками,
+      приятными сюрпризами и теплом.
+      Желаю тебе много радости, вдохновения
+      и исполнения самых заветных желаний!
+    </p>
+    <p>С чуханством! 🌷</p>
+  </div>
+</div>
+  <section id="surprise">
+    <div class="heart">💜</div>
+    <h1>С днём рождения!</h1>
+    <p>
+      Желаю тебе побольше счастливых моментов,
+      искренних улыбок и исполнения желаний.
+      Пусть рядом будут хорошие люди,
+      а каждый новый день приносит что-то приятное!
+    </p>
+    я бомж, так что не выёбываемся
+    <p>Оставайся такой же замечательной! 🌸</p>
+    <div style="margin-top:30px;">
+  <h2>А теперь ещё один прикл 🎁</h2>
+  <div style="margin-top:30px; text-align:center;">
+  <h2>И ещё кое-что для тебя 💌</h2>
+
+ <button onclick="document.getElementById('secretLetter').style.display='block'" style="font-size:60px; background:#ead5ff; border:none; border-radius:20px; padding:15px 25px; cursor:pointer;">
+  💌
+</button>
+  <div id="secretLetter"
+   style="display:none; width:85%; max-width:400px; margin:20px auto 0;
+padding:25px; box-sizing:border-box; text-align:center;
+    background:#fff8ff; border-radius:20px; color:#704080;
+    box-shadow:0 5px 25px #d8aaff;">
+
+    <h2>Тебе анонка </h2>
+    <p>
+      Пусть в твоей жизни будет побольше радостных моментов,
+      искренних улыбок и приятных сюрпризов.
+      Желаю тебе верить в себя, мечтать смело
+      и никогда не терять свою индивидуальность!
+      Спасибо тебе за твою поддержку когда я реально сбирался уйти с музыки..
+    </p>
+    <p>С днём рождения! ✨</p>
+  </div>
+</div>
+<button onclick="openGift()" style="font-size:55px; background:linear-gradient(135deg,#e8caff,#c084fc); border:none; border-radius:25px; padding:15px 25px; cursor:pointer; box-shadow:0 0 20px #d8aaff;">
+  🎁
+</button>
+  <div id="giftMessage" style="
+    display:none;
+    padding:20px;
+    margin-top:15px;
+    background:#f3e7ff;
+    border-radius:20px;
+  ">
+    <h2>Ты заслуживаешь самого ахуенного по твоему вайбу! 💜</h2>
+    <p>
+      Пусть каждый из твоих дней будет веселым,не грусти Snikers sni, Коронные фразочки: пиздорванка, ХАХАХАХ.
+      ярких впечатлений и исполнения желаний! ДИИНААССТИИИЯЯЯЯЯ
+    </p>
+    <div>💜 ✨ 🌷 ✨ 💜</div>
+  </div>
+</div>
+    <div class="stars">✨ 💜 ✨ 🌷 ✨</div>
+
+    <button id="musicButton" onclick="toggleMusic()">
+      ⏸ Пауза
+    </button>
+  </section>
+  <div style="text-align:center; padding:25px; color:#9873bd; font-size:14px;">
+  Сделано специально с долбоебизмом для тебя 💜
+  <br>
+  ✨ С днём рождения, Лера! ✨
+</div>
+
+</main>
+
+<script>
+let heartTimer = null;
+
+function openSurprise() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("surprise").style.display = "block";
+  for (let i = 0; i < 25; i++) {
+  setTimeout(createHeart, i * 100);
+}
+
+  const music = document.getElementById("music");
+  music.volume = 1;
+
+  music.play().then(() => {
+    document.getElementById("musicButton").textContent = "⏸ Пауза";
+  }).catch(() => {
+    document.getElementById("musicButton").textContent = "▶ Продолжить";
+  });
+  if (!heartTimer) {
+    heartTimer = setInterval(createHeart, 700);
+    setInterval(createStar, 500);
+  }
+}
+
+function toggleMusic() {
+  const music = document.getElementById("music");
+  const button = document.getElementById("musicButton");
+
+  if (music.paused) {
+    music.play().then(() => {
+      button.textContent = "⏸ Пауза";
+    }).catch(() => {
+      button.textContent = "▶ Продолжить";
+    });
+  } else {
+    music.pause();
+    button.textContent = "▶ Продолжить";
+  }
+}
+
+function createHeart() {
+   function createStar() {
+  const star = document.createElement("div");
+
+  star.textContent = "✨";
+  star.style.position = "fixed";
+  star.style.left = Math.random() * 100 + "vw";
+  star.style.top = "-30px";
+  star.style.fontSize = (12 + Math.random() * 20) + "px";
+  star.style.pointerEvents = "none";
+  star.style.zIndex = "1";
+
+  document.body.appendChild(star);
+
+  star.animate(
+    [
+      { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+      { transform: "translateY(110vh) rotate(360deg)", opacity: 0 }
+    ],
+    {
+      duration: 5000,
+      easing: "linear"
+    }
+  );
+
+  setTimeout(() => star.remove(), 5000);
+}
+  const heart = document.createElement("div");
+  heart.className = "floating-heart";
+
+  const symbols = ["💜", "💗", "✨", "🌸", "💕"];
+  heart.textContent =
+    symbols[Math.floor(Math.random() * symbols.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 22) + "px";
+
+  document.body["appendChild"](heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+function openGift() {
+  const message = document.getElementById("giftMessage");
+
+  if (!message) {
+    alert("Не найден блок подарка!");
+    return;
+  }
+
+message.style.display = "block" 
+message.style.opacity = "0";
+message.style.transform = "scale(0.7)";
+message.style.transition = "all 0.6s ease";
+
+setTimeout(() => {
+  message.style.opacity = "1";
+  message.style.transform = "scale(1)";
+}, 50);
+
+ for (let i = 0; i < 30; i++) {
+  setTimeout(createHeart, i * 80);
+}
+}
+function openLetter() {
+ 
+  letter.style.display = "block";
+  letter.style.opacity = "0";
+  letter.style.transform = "scale(0.8)";
+  letter.style.transition = "all 0.6s ease";
+
+  setTimeout(() => {
+    letter.style.opacity = "1";
+    letter.style.transform = "scale(1)";
+  }, 50);
+
+  for (let i = 0; i < 7; i++) {
+    setTimeout(createHeart, i * 200);
+  }
+}
+
+
+</script>
+
+</body>
+</html>
